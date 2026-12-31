@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meeting Reply Assistant · Họp tiếng Anh, trả lời tự tin</title>
+  <meta name="description" content="Thử ba cách trả lời tiếng Anh có bản dịch tiếng Việt trong cuộc họp. Tiện ích Chrome hỗ trợ phụ đề Slack, Teams và âm thanh tab.">
+  <meta name="theme-color" content="#080c1e">
+  <link rel="canonical" href="https://minhhau0747.github.io/meeting-reply-assistant/">
+  <meta property="og:title" content="Meeting Reply Assistant">
+  <meta property="og:description" content="Gợi ý trả lời tiếng Anh ngay trong cuộc họp, kèm bản dịch tiếng Việt.">
+  <meta property="og:image" content="https://minhhau0747.github.io/meeting-reply-assistant/preview.png">
+  <meta property="og:url" content="https://minhhau0747.github.io/meeting-reply-assistant/">
+  <link rel="icon" href="./assets/logo-C_yTubVT.png">
+  <link rel="preload" as="image" href="./assets/dusk-BjicYq1X.webp">
+  <script type="module" crossorigin src="./assets/index-Dp45CVDy.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bvbnqxu5.css">
+</head>
+<body id="top">
+  <div class="landscape" aria-hidden="true">
+    <div id="stars"></div><div class="comet"></div><div class="comet second"></div>
+    <svg id="waves" viewBox="0 0 1600 320" preserveAspectRatio="none">
+      <defs><linearGradient id="spectrum">
+        <stop stop-color="#6aeaff"/><stop offset=".21" stop-color="#8cafff"/>
+        <stop offset=".53" stop-color="#888fff"/><stop offset=".8" stop-color="#d99aff"/><stop offset="1" stop-color="#ffcbf5"/>
+      </linearGradient></defs>
+    </svg>
+  </div>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="./assets/logo-C_yTubVT.png" alt="" width="36" height="36">Meeting Reply Assistant</a>
+    <nav id="nav">
+      <a href="#demo"><span data-en="Live demo">Trải nghiệm</span></a>
+      <a href="#install"><span data-en="Setup">Cài đặt</span></a>
+      <a href="#faq"><span data-en="FAQ">Hỏi đáp</span></a>
+    </nav>
+    <div class="tools">
+      <button id="lang" title="Switch language / Đổi ngôn ngữ"><svg class="ico globe" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>VI</span></button>
+      <a class="git" href="https://github.com/MinhHau0747/meeting-reply-assistant" aria-label="GitHub"><svg class="ico github" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.57.1.77-.25.77-.54l-.01-2.12c-3.16.69-3.83-1.34-3.83-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.04-.7.07-.69.07-.69 1.14.08 1.75 1.18 1.75 1.18 1.02 1.74 2.67 1.23 3.32.94.1-.73.4-1.23.73-1.51-2.53-.29-5.19-1.27-5.19-5.63 0-1.25.45-2.26 1.18-3.06-.12-.29-.51-1.45.12-3.02 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.57.24 2.73.12 3.02a4.36 4.36 0 0 1 1.18 3.06c0 4.37-2.66 5.34-5.2 5.62.41.36.78 1.05.78 2.12v3.09c0 .3.2.65.79.54A11.4 11.4 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
+      <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ico menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <a class="badge" href="https://github.com/MinhHau0747/meeting-reply-assistant/releases/tag/v0.5.1"><svg class="ico spark" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10.2 3q1.5 8 9 9.5-7.5 1-9 9.5-1.5-8.5-9-9.5 7.5-1.5 9-9.5ZM19 0q.6 4 5 5-4.4 1-5 5-.8-4-5-5 4.2-.8 5-5Z"/></svg><span data-en="Chrome extension">Tiện ích Chrome</span><b>·</b>v0.5.1</a>
+      <h1><span data-en="English meetings,">Họp tiếng Anh,</span> <em data-en="confident replies.">trả lời tự tin.</em></h1>
+      <p data-en="Get three English replies with Vietnamese translations during calls on Slack, Google Meet, Teams and Zoom.">Nhận ngay ba gợi ý trả lời bằng tiếng Anh kèm bản dịch tiếng Việt trong cuộc họp trên Slack, Google Meet, Teams và Zoom.</p>
+      <div class="actions">
+        <a class="btn download" href="https://github.com/MinhHau0747/meeting-reply-assistant/releases/download/v0.5.1/meeting-reply-assistant-v0.5.1-chrome.zip"><svg class="ico chrome" aria-hidden="true" viewBox="0 0 24 24"><g stroke="none"><path d="M1.5 6.3A12 12 0 0 1 22.4 6H12l-4.9 8.9Z" fill="#ff5650"/><path d="M22.4 6A12 12 0 0 1 12 24l5.2-9L12 6Z" fill="#ffc633"/><path d="M12 24A12 12 0 0 1 1.5 6.3L7 15h10Z" fill="#39c477"/><circle cx="12" cy="12" r="5.2" fill="#3786ff" stroke="white"/></g></svg><span data-en="Download for Chrome">Tải cho Chrome</span><svg class="ico download" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+        <a class="btn ghost" id="play" href="#demo"><svg class="ico play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4q0-2 2-1l13 8q1.6 1 0 2L8 21q-2 1-2-1Z"/></svg><span data-en="Play demo">Xem demo</span></a>
+      </div>
+    </section>
+    <section id="demo" aria-label="Demo" data-stage="suggestion" class="frame">
+      <div class="panel">
+        <div class="bar">
+          <img src="./assets/logo-C_yTubVT.png" width="26" height="26" alt=""><strong>Meeting Reply Assistant</strong>
+          <div class="status"><i></i><span id="state">Đang nghe</span></div>
+          <button id="expand" aria-label="Phóng to / Expand"><svg class="ico expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+        </div>
+        <div class="timeline" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="speaker">
+          <img src="./assets/sophie-DgkNuFoY.svg" alt="" width="52" height="52">
+          <div><div class="who">Sophie <span>·</span> <span>Slack Huddle</span></div>
+          <p id="question" lang="en">Can you give us a quick update on the project?</p></div>
+          <div id="signal" aria-hidden="true"></div>
+        </div>
+        <div class="suggestion">
+          <div class="controls">
+            <div id="styles" role="group" aria-label="Cách trả lời / Reply style">
+              <button aria-pressed="true"><svg class="ico bolt" aria-hidden="true" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-13h-8Z"/></svg><span data-en="Short">Ngắn</span></button>
+              <button aria-pressed="false"><svg class="ico detail" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-en="Detailed">Chi tiết</span></button>
+              <button aria-pressed="false"><svg class="ico clock" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span data-en="Buy time">Xin thời gian</span></button>
+            </div>
+            <button id="translate" role="switch" aria-checked="true"><span data-en="Translation">Bản dịch</span><i></i></button>
+          </div>
+          <div id="pending"></div>
+          <div class="response" aria-live="off">
+            <svg class="ico spark" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10.2 3q1.5 8 9 9.5-7.5 1-9 9.5-1.5-8.5-9-9.5 7.5-1.5 9-9.5ZM19 0q.6 4 5 5-4.4 1-5 5-.8-4-5-5 4.2-.8 5-5Z"/></svg>
+            <p id="answer" lang="en">We’re on track to finish the first version by Friday.</p>
+            <p id="translation" lang="vi">Chúng tôi vẫn dự kiến hoàn thành phiên bản đầu tiên vào thứ Sáu.</p>
+          </div>
+        </div>
+        <div class="bottom">
+          <span class="hint"><span data-en="Simulation">Mô phỏng</span> <span id="count">01 / 03</span></span>
+          <div class="transport">
+            <button id="pause" type="button" aria-label="Tạm dừng">
+              <svg class="ico pause-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>
+              <svg class="ico resume-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8Z" fill="currentColor"/></svg>
+              <span>Tạm dừng</span>
+            </button>
+            <button id="restart" type="button" aria-label="Phát lại">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg>
+            </button>
+            <button id="sound" type="button" aria-label="Bật giọng đọc" aria-pressed="false">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4 5 9H2v6h3l6 5Z"/><path class="sound-on" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="sound-off" d="m16 9 6 6m0-6-6 6"/></svg>
+            </button>
+          </div>
+          <button id="next"><span data-en="Next question">Câu hỏi khác</span><svg class="ico arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <p class="note" id="note">Demo dùng câu mẫu, không thu âm. Chọn một gợi ý để tạm dừng.</p>
+    <dialog aria-labelledby="big">
+      <button id="close" aria-label="Đóng / Close"><svg class="ico close" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+      <p id="big" lang="en"></p><p id="small" lang="vi"></p>
+    </dialog>
+    <section id="install" class="content">
+      <div class="aside">
+        <div class="label"><svg class="ico download" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span data-en="Setup">Cài đặt</span></div>
+        <h2><span data-en="Ready for your">Sẵn sàng cho</span> <em><span data-en="next meeting.">cuộc họp tới.</span></em></h2>
+        <p><span data-en="For desktop Chrome. Bring your own AI provider.">Dành cho Chrome trên máy tính. Bạn cần kết nối dịch vụ AI của mình.</span></p>
+        <a class="btn download" href="https://github.com/MinhHau0747/meeting-reply-assistant/releases/download/v0.5.1/meeting-reply-assistant-v0.5.1-chrome.zip"><svg class="ico chrome" aria-hidden="true" viewBox="0 0 24 24"><g stroke="none"><path d="M1.5 6.3A12 12 0 0 1 22.4 6H12l-4.9 8.9Z" fill="#ff5650"/><path d="M22.4 6A12 12 0 0 1 12 24l5.2-9L12 6Z" fill="#ffc633"/><path d="M12 24A12 12 0 0 1 1.5 6.3L7 15h10Z" fill="#39c477"/><circle cx="12" cy="12" r="5.2" fill="#3786ff" stroke="white"/></g></svg><span data-en="Download for Chrome">Tải cho Chrome</span><svg class="ico download" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+        <small>v0.5.1 &nbsp; · &nbsp; ZIP &nbsp; · &nbsp; <a href="#ai-recreation"><span data-en="AI terms">Quy định về AI</span></a></small>
+      </div>
+      <ol>
+        <li>
+          <h3 data-en="Download and extract">Tải và giải nén</h3>
+          <p data-en="Unzip the file to a permanent folder. Copy the address below and paste it into Chrome’s address bar.">Giải nén ZIP vào một thư mục cố định. Sao chép địa chỉ bên dưới và dán vào thanh địa chỉ Chrome.</p>
+          <button id="copy"><code>chrome://extensions</code><svg class="ico copy" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><span data-en="Copy">Sao chép</span></button>
+        </li>
+        <li>
+          <h3 data-en="Load the extension in Chrome">Thêm tiện ích vào Chrome</h3>
+          <p data-en="Enable Developer mode, click Load unpacked, then select the extension folder containing manifest.json. Pin the extension to your toolbar.">Bật Chế độ dành cho nhà phát triển, chọn Tải tiện ích đã giải nén và mở thư mục extension chứa manifest.json. Ghim tiện ích lên thanh công cụ.</p>
+        </li>
+        <li>
+          <h3 data-en="Connect your AI provider">Kết nối AI</h3>
+          <p data-en="Open Cài đặt → Nguồn AI in the extension. Add your Gemini or Claude API key, or connect Claude CLI on Windows. Enter your Slack name and a short meeting note to personalize replies.">Vào Cài đặt → Nguồn AI trong tiện ích. Nhập khóa Gemini hoặc Claude API, hoặc kết nối Claude CLI trên Windows. Điền tên Slack và ghi chú ngắn để gợi ý sát với công việc của bạn.</p>
+        </li>
+        <li>
+          <h3 data-en="Choose a listening mode">Chọn cách nghe</h3>
+          <div class="modes"><button id="slack" aria-pressed="true">Slack Huddle</button><button id="audio" aria-pressed="false">Meet · Teams · Zoom</button></div>
+          <p id="instructions" aria-live="polite">Bật Captions trong Slack Huddle trên Chrome. Chọn Caption của app rồi bấm Bắt đầu đọc. Giữ phụ đề hiển thị.</p>
+          <p><span data-en="Get consent before processing conversations. AI and speech services may charge fees.">Xin phép trước khi xử lý hội thoại. Dịch vụ AI và nhận dạng giọng nói có thể tính phí.</span> <a href="https://github.com/MinhHau0747/meeting-reply-assistant/blob/main/PRIVACY.md"><span data-en="Privacy">Quyền riêng tư</span></a></p>
+        </li>
+      </ol>
+    </section>
+    <section id="faq" class="content">
+      <div><div class="label"><svg class="ico spark" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10.2 3q1.5 8 9 9.5-7.5 1-9 9.5-1.5-8.5-9-9.5 7.5-1.5 9-9.5ZM19 0q.6 4 5 5-4.4 1-5 5-.8-4-5-5 4.2-.8 5-5Z"/></svg><span data-en="FAQ">Hỏi đáp</span></div>
+        <h2><span data-en="Have a">Bạn còn</span> <em><span data-en="question?">thắc mắc?</span></em></h2>
+        <a class="more" href="https://github.com/MinhHau0747/meeting-reply-assistant/blob/main/FAQ.md"><span data-en="Read more on GitHub">Xem thêm trên GitHub</span><svg class="ico arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div>
+        <details id="ai-recreation">
+          <summary><span data-en="Can I use AI to recreate the extension?">Tôi có thể dùng AI để tái tạo tiện ích không?</span></summary>
+          <p data-en="Section 3.1 requires the publisher’s prior written permission to use AI to copy or recreate protected parts of the extension. This includes giving an AI tool the ZIP, extension files or screenshots for that purpose.">Theo mục 3.1, bạn cần được bên phát hành cho phép trước bằng văn bản để dùng AI sao chép hoặc tái tạo phần được bảo vệ của tiện ích. Điều này bao gồm việc đưa ZIP, tệp tiện ích hoặc ảnh chụp cho AI phân tích nhằm mục đích đó.</p>
+          <p data-en="You can still use AI for replies, troubleshooting or safety checks unrelated to copying. Existing Apache 2.0 and third-party rights are preserved.">Bạn vẫn có thể dùng AI để gợi ý câu trả lời, chẩn đoán lỗi hoặc kiểm tra an toàn khi không nhằm sao chép. Các quyền đã cấp theo Apache 2.0 và giấy phép bên thứ ba vẫn được giữ nguyên.</p>
+          <p><a href="https://github.com/MinhHau0747/meeting-reply-assistant/blob/main/EULA.md"><span data-en="Read the full license">Đọc toàn bộ EULA</span> ↗</a></p>
+        </details>
+        <details><summary><span data-en="Is the extension free?">Tiện ích có miễn phí không?</span></summary><p data-en="The extension is free to use. Connect your own AI provider. AI and speech services may charge fees or impose usage limits.">Bạn có thể tải và dùng tiện ích miễn phí. Bạn cần tự kết nối dịch vụ AI. Nhà cung cấp AI hoặc nhận dạng giọng nói có thể tính phí và giới hạn lượt dùng.</p></details>
+        <details><summary><span data-en="Which meeting apps can I use?">Tôi có thể dùng với ứng dụng họp nào?</span></summary><p data-en="Use Slack Huddle or Teams live captions in Chrome or choose tab audio for Google Meet, Teams or Zoom on the web. Open your call in desktop Chrome.">Dùng phụ đề Slack Huddle hoặc Teams trên Chrome hoặc chọn âm thanh tab khi họp qua Google Meet, Teams hay Zoom trên web. Hãy mở cuộc họp trong Chrome trên máy tính.</p></details>
+        <details><summary><span data-en="Where does meeting data go?">Ai nhận được nội dung cuộc họp?</span></summary><p data-en="Ask permission before use. Your AI provider receives questions, recent conversation and saved context. Tab audio may go to a speech service. Share only the window you want people to see.">Hãy xin phép trước khi dùng. Dịch vụ AI bạn chọn nhận câu hỏi, hội thoại gần đây và thông tin bạn đã lưu. Âm thanh tab có thể được gửi đến dịch vụ nhận dạng giọng nói. Chỉ chia sẻ cửa sổ bạn muốn người khác thấy.</p></details>
+        <details><summary><span data-en="What if it misses a question?">Nếu tiện ích bỏ sót câu hỏi thì sao?</span></summary><p data-en="Click Gợi ý ngay or press Alt + Space while the question is still in the recent transcript. Click any suggestion to enlarge it and speak when ready.">Bấm Gợi ý ngay hoặc nhấn Alt + Space khi câu hỏi vẫn còn trong đoạn hội thoại gần nhất. Bạn có thể bấm vào một gợi ý để phóng to và tự nói khi sẵn sàng.</p></details>
+        <details><summary><span data-en="How do I update the extension?">Có thể cập nhật mà vẫn giữ cài đặt không?</span></summary><p data-en="Extract the new version to the same location. Open chrome://extensions, click Reload on Meeting Reply Assistant and refresh the meeting tab. Keep the existing extension installed to preserve its data.">Giải nén bản mới vào đúng vị trí cũ. Mở chrome://extensions, bấm Tải lại trên thẻ Meeting Reply Assistant, rồi làm mới tab họp. Giữ nguyên tiện ích đã cài để tránh mất dữ liệu.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="./assets/logo-C_yTubVT.png" alt="" width="36" height="36">Meeting Reply Assistant</a><a href="https://github.com/MinhHau0747/meeting-reply-assistant/blob/main/EULA.md">EULA</a><a href="https://github.com/MinhHau0747/meeting-reply-assistant/blob/main/PRIVACY.md"><span data-en="Privacy">Quyền riêng tư</span></a><a href="https://github.com/MinhHau0747/meeting-reply-assistant"><svg class="ico github" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.57.1.77-.25.77-.54l-.01-2.12c-3.16.69-3.83-1.34-3.83-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.04-.7.07-.69.07-.69 1.14.08 1.75 1.18 1.75 1.18 1.02 1.74 2.67 1.23 3.32.94.1-.73.4-1.23.73-1.51-2.53-.29-5.19-1.27-5.19-5.63 0-1.25.45-2.26 1.18-3.06-.12-.29-.51-1.45.12-3.02 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.57.24 2.73.12 3.02a4.36 4.36 0 0 1 1.18 3.06c0 4.37-2.66 5.34-5.2 5.62.41.36.78 1.05.78 2.12v3.09c0 .3.2.65.79.54A11.4 11.4 0 0 0 12 .8Z"/></svg>GitHub</a></footer>
+</body>
+</html>
