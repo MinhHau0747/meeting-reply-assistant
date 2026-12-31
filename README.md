@@ -125,10 +125,10 @@ Click **Mở khung nổi** and keep the side panel open. Click **Dọc** to see 
 
 ## Choose how to listen
 
-| Slack Huddles in Chrome | Google Meet, Teams or Zoom in Chrome |
+| Teams or Slack Huddles in Chrome | Tab audio in Chrome, including Google Meet and Zoom |
 | --- | --- |
 | ![Caption source selected with the Start reading and Open floating window buttons](https://minhhau0747.github.io/meeting-reply-assistant/guide/start.png) | ![Tab audio selected with the Start listening and Open floating window buttons](https://minhhau0747.github.io/meeting-reply-assistant/guide/audio.png) |
-| Open **Captions** in the Huddle window. Choose **Caption của app** and click **Bắt đầu đọc**. Keep the captions visible. | Open the extension on the meeting tab. Choose **Âm thanh tab** and click **Bắt đầu nghe**. Select Chrome speech recognition or Deepgram in Settings. |
+| Turn on **Live captions** in Teams web (`teams.live.com` or `teams.microsoft.com`) or **Captions** in Slack Huddle. Choose **Caption của app** and click **Bắt đầu đọc**. Keep the captions visible. | Open the extension on the meeting tab. Choose **Âm thanh tab** and click **Bắt đầu nghe**. Select Chrome speech recognition or Deepgram in Settings. |
 
 For a separate Huddle window, focus it and press **Alt + Shift + L** to start tab audio. Check `chrome://extensions/shortcuts` if the shortcut is unavailable. Switching input modes stops capture.
 
@@ -157,8 +157,8 @@ Theo [mục 3.1 của EULA](EULA.md#tiếng-việt), bạn cần được phép 
 
 1. Giải nén vào thư mục cố định. Mở `chrome://extensions`, bật **Chế độ dành cho nhà phát triển**, bấm **Tải tiện ích đã giải nén** và chọn thư mục **extension** chứa `manifest.json`.
 2. Mở lại tab họp rồi bấm biểu tượng tiện ích. Vào **Cài đặt → Nguồn AI** để chọn Claude API, Gemini hoặc Claude CLI trên Windows. Nếu bật nhiều nguồn, tiện ích ưu tiên theo thứ tự này. Kiểm tra nhãn **Đang dùng**.
-3. Điền **Tên của bạn** đúng như Slack hiển thị. Ghi ngắn gọn những gì đã xác nhận, ví dụ *“Đã sửa lỗi thanh toán. Máy tính đã kiểm tra xong, điện thoại đang kiểm tra lại.”*
-4. Với **Slack Huddle**, bật **Captions** trong cửa sổ họp, chọn **Caption của app** rồi bấm **Bắt đầu đọc**. Với **Meet, Teams hoặc Zoom trên web**, chọn **Âm thanh tab** rồi bấm **Bắt đầu nghe**.
+3. Điền **Tên của bạn** đúng như Teams hoặc Slack hiển thị. Ghi ngắn gọn những gì đã xác nhận, ví dụ *“Đã sửa lỗi thanh toán. Máy tính đã kiểm tra xong, điện thoại đang kiểm tra lại.”*
+4. Với **Teams web hoặc Slack Huddle**, bật phụ đề trong cửa sổ họp, chọn **Caption của app** rồi bấm **Bắt đầu đọc**. Với **Meet hoặc Zoom trên web**, chọn **Âm thanh tab** rồi bấm **Bắt đầu nghe**.
 5. Bấm **Mở khung nổi** và giữ thanh bên mở. Nếu tiện ích bỏ sót câu hỏi, bấm **Gợi ý ngay**. Bấm vào câu trả lời để phóng to. Kiểm tra thông tin và điền phần `[...]` trước khi nói.
 6. Với cuộc họp thường, bấm **Dừng đọc** hoặc **Dừng nghe**. Với phiên Claude CLI đã nạp kho, bấm **Kết thúc phỏng vấn**. Xem lại ghi chú cũ trước cuộc họp tiếp theo.
 

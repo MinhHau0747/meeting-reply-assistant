@@ -28,7 +28,7 @@ Select a saved project, choose **Kết hợp** or **Linh hoạt**, and check tha
 
 ### Why did it miss a question?
 
-1. In a Slack Huddle, open **Captions** in the browser window and keep the transcript visible. Click **Bắt đầu đọc** in the extension. Reload Slack after installing or updating.
+1. Enable **Live captions** on Teams web or **Captions** in a Slack Huddle and keep them visible. Click **Bắt đầu đọc**. The status changes from **Đang chờ caption…** to **Đang đọc caption** when new text arrives. Check that **Tên của bạn** does not match the other speaker. Reopen the meeting tab after installing or updating.
 2. For another meeting site, use **Âm thanh tab** on the tab playing the conversation. For a separate Huddle window, focus it and use **Alt + Shift + L**.
 3. Check the active AI source. Try **Gợi ý ngay** before the next speaker starts. The detector uses English phrasing and punctuation, so an indirect request can still slip through.
 
@@ -68,7 +68,7 @@ In desktop Chrome, open Teams on the web, turn on live captions, keep them visib
 
 **Vì sao đã nhập Gemini mà vẫn dùng Claude?** Tiện ích chọn nguồn đầu tiên đang bật và sẵn sàng. Tắt Claude API nếu muốn ưu tiên Gemini. Tắt công tắc vẫn giữ khóa đã lưu.
 
-**Đang họp mà không thấy gợi ý?** Với Slack, bật Captions và bấm **Bắt đầu đọc**. Với Meet, Teams hoặc Zoom, mở tiện ích từ tab phát tiếng và bấm **Bắt đầu nghe**. Nếu chỉ sót một câu, bấm **Gợi ý ngay** khi câu đó còn mới nhất.
+**Đang họp mà không thấy gợi ý?** Với Teams web hoặc Slack, bật phụ đề và bấm **Bắt đầu đọc**. Khi có lời thoại mới, trạng thái chuyển từ **Đang chờ caption…** sang **Đang đọc caption**. Kiểm tra để **Tên của bạn** không trùng tên người hỏi. Với Meet hoặc Zoom, mở tiện ích từ tab phát tiếng và bấm **Bắt đầu nghe**. Nếu chỉ sót một câu, bấm **Gợi ý ngay** khi câu đó còn mới nhất.
 
 **Có cần cài Claude CLI không?** Chỉ cần cầu nối trên Windows nếu bạn chọn dùng tài khoản Claude Code. Người dùng API có thể bỏ qua. Nếu thiết bị chặn bộ cài, hãy dùng dịch vụ được phép hoặc liên hệ quản trị viên.
 
